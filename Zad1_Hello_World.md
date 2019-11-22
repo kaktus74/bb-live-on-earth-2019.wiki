@@ -26,3 +26,4 @@ $ git commit -m "Zad1"
 $ git push origin hugin66
 ```
 Powodzenia!
+Pamiętaj, że niezbędną wiedzę znajdziesz w linkach [tutaj](Home)
