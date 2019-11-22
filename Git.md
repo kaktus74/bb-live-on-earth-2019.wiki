@@ -5,7 +5,7 @@ Przepływ pracy:
 
 ### Publikowanie zmian
 
-plik lokalny --add--> indeks --commit--> repozytorium lokalne --push--> repozytorium zdalne 
+**plik lokalny** --add--> **indeks** --commit--> **repozytorium lokalne** --push--> **repozytorium zdalne** 
 
 
 `$ git add zmieniony-lub-nowy-plik.py`
@@ -22,7 +22,7 @@ plik lokalny --add--> indeks --commit--> repozytorium lokalne --push--> repozyto
 
 ### Pobieranie zmian od innych:
 
-folder lokalny <--pull-- repozytorium zdalne 
+**folder lokalny** <--pull-- **repozytorium zdalne** 
 
 `$ git pull`
 
