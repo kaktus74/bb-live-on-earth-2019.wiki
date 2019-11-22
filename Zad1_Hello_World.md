@@ -19,7 +19,7 @@ Co trzeba zrobić:
 - stwórz plik src/zadania/zad1_<nick>.py np. src/zadania/zad1-hugin66.py
 - w pliku wpisz kod pythona, uruchom, sprawdź czy działa
 - zapisz zmiany
-- dodaj plik do lokalnego repozytorium:
+- dodaj plik do lokalnego repozytorium, a następnie wyślij na serwer:
 ```
 $ git add src/zadania/zad1-hugin66.py
 $ git commit -m "Zad1"
