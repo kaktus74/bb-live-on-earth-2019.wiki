@@ -2,6 +2,7 @@
 
 - [Bash](Bash)
 - [Git](Git)
+- [Python](https://www.flynerd.pl/tag/python-kurs)
 
 # Ćwiczenia
 
