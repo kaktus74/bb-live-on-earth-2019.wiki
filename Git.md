@@ -1,7 +1,9 @@
 ## Git
 
+Więcej szczegółó znajdziecie tutaj: https://rogerdudler.github.io/git-guide/index.pl.html
 
-Przepływ pracy:
+Teraz wystarczą nam podstawowe rzeczy:
+
 
 ### Publikowanie zmian
 
