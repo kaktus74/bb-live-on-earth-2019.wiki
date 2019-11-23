@@ -8,4 +8,6 @@
 # Ćwiczenia
 
 - [Zad1 - Hello World!](Zad1_Hello_World)
+- [Zad2 - Poznaj basha](Zad2_Poznaj_Basha)
+- [Zad3 - Symulator rzutów kostką](Zad3_Symulator_Rzutow_Kostka)
 
