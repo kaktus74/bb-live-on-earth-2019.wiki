@@ -16,7 +16,7 @@ Co trzeba zrobić:
   - mathie6
   - nakropek
 
-- stwórz plik src/zadania/zad1_<nick>.py np. src/zadania/zad1-hugin66.py
+- stwórz plik `src/zadania/zad1_<nick>.py` np. `src/zadania/zad1-hugin66.py`
 - w pliku wpisz kod pythona, uruchom, sprawdź czy działa
 - zapisz zmiany
 - dodaj plik do lokalnego repozytorium, a następnie wyślij na serwer
