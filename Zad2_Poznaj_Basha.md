@@ -1,4 +1,0 @@
-Wymagania:
-- konsola bash
-
-Zadanie
