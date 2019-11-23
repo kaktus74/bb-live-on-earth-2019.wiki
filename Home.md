@@ -3,6 +3,7 @@
 - [Bash](Bash)
 - [Git](Git)
 - [Python](https://www.flynerd.pl/tag/python-kurs)
+- [Przewodnik po Fazie 2.](https://projects.raspberrypi.org/en/projects/code-for-your-astro-pi-mission-space-lab-experiment)
 
 # Ćwiczenia
 
