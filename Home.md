@@ -1,9 +1,4 @@
-## Do zrobienia
-
-- kaktus74: udostępnij RPi zdalnie
-- ?: stwórz szkielet programu wg zarysu poniżej
-
-### Zarys pracy programu głównego
+# Zarys pracy programu głównego
 - ustaw linie TLE opisujące orbitę
 - powtarzaj dopóki nie upłynął czas misji
 - określ i zapisz pozycję i czas
