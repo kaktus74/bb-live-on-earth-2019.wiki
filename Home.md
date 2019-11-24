@@ -1,13 +1,14 @@
 # Zarys pracy programu głównego
 - ustaw linie TLE opisujące orbitę
 - powtarzaj dopóki nie upłynął czas misji
-- określ i zapisz pozycję i czas
-- określ i zapisz pomiary (pole magnetyczne etc.)
+  - określ i zapisz pozycję i czas
+  - określ i zapisz pomiary (pole magnetyczne etc.)
   - zrób i zapisz zdjęcie
   - dopisz pozycję i czas do metadanych EXIF zdjęcia
-  - jeśli zdjęcie jest bezwartościowe to je usuń
+  - jeśli zdjęcie jest bezwartościowe to je usuń (np sama woda albo chmury)
   - oszacuj potrzebne i dostępne miejsce na dysku. Przestań zapisywać zdjęcia jeśli miejsce się kończy
-  - grzecznie zakończ pracę programu
+  - prześpij się tak długo, aż stacja się wystarczająco przesunie (to zależy od prędkości stacji i pola widzenia obiektywu)
+- grzecznie zakończ pracę programu
 
 
 # Przydatne
