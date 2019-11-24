@@ -1,3 +1,17 @@
+## Do zrobienia
+
+### Zarys pracy programu głównego
+- ustaw linie TLE opisujące orbitę
+- powtarzaj dopóki nie upłynął czas misji
+- określ i zapisz pozycję i czas
+- określ i zapisz pomiary (pole magnetyczne etc.)
+  - zrób i zapisz zdjęcie
+  - dopisz pozycję i czas do metadanych EXIF zdjęcia
+  - jeśli zdjęcie jest bezwartościowe to je usuń
+  - oszacuj potrzebne i dostępne miejsce na dysku. Przestań zapisywać zdjęcia jeśli miejsce się kończy
+  - grzecznie zakończ pracę programu
+
+
 # Przydatne
 
 - [Bash](Bash)
