@@ -22,5 +22,6 @@
 
 - [Zad1 - Hello World!](Zad1_Hello_World)
 - [Zad2 - Symulator rzutów kostką](Zad2_Symulator_Rzutow_Kostka)
+- [Zad3 - Zapisywanie danych w pliku](Zad3_Zapisywanie_Danych_W_Pliku)
 
 
