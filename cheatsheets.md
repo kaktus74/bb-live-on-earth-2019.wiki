@@ -53,7 +53,10 @@ powitanie = "Jestem %s i mam %d lat" % (imie, wiek)
 albo nowocześniej (i czasem wygodniej):
 powitanie = "Jestem {0} i mam {1} lat".format(imie, wiek)
 
+Idź spać na 5s:
+import time
 
+time.sleep(5)
 
 
 ```
