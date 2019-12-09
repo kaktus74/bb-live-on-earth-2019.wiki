@@ -11,6 +11,7 @@ Operacja                                     Bash                               
 -------------------------------------------------------------------------------------------------------------------
 
 Pokaż gdzie jestem                           $ pwd                                        os.getcwd()
+Pokaż co jest na gałęzi                      $ ls -la                                    
 Przejdź do gałęzi 'dane'                     $ cd dane                                    os.chdir('dane')  
 Przejdź do wyższej gałęzi                    $ cd ..                                      os.chdir('..')
 Stwórz gałąź 'images_20191209'               $ mkdir images_20191209                      os.mkdir('images_20191209')
@@ -19,5 +20,6 @@ Dopisz 'Witam z pliku' do pliku              $ echo 'Witam z pliku' >> powitanie
                                                                                           plik.flush()
 Wypisz zawartość pliku                       $ cat powitanie.txt                          print(plik.readlines())
 Zamknij plik                                                                              plik.close()
+Podziel ścieżkę na folder i plik                                                          os.path.split('./dane/earth.jpg')
  
 ```
