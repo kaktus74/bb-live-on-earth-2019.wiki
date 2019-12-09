@@ -17,5 +17,7 @@ Stwórz gałąź 'images_20191209'               $ mkdir images_20191209        
 Stwórz nowy plik 'earth.jpg'                 $ touch earth.jpg                            plik = open('earth.jpg','w')
 Dopisz 'Witam z pliku' do pliku              $ echo 'Witam z pliku' >> powitanie.txt      plik.write('Witam z pliku')
                                                                                           plik.flush()
+Wypisz zawartość pliku                       $ cat powitanie.txt                          print(plik.readlines())
+Zamknij plik                                                                              plik.close()
  
 ```
