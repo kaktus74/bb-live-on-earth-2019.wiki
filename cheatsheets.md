@@ -1,4 +1,21 @@
+## Operacje na plikach
+*Uwaga!*
+W Pythonie należy najpierw wywołać wymagane moduły:
 ```
-Operacja                                     Bash                                              Python
-Przejdź do gałęzi 'dane'                     $ cd dane                                         os.chdir('dane')  
-Przejdź do wyższej gałęzi                    $ cd ..                                           os.chdir('..')
+import os
+import os.path
+```
+
+```
+Operacja                                     Bash                                         Python
+-------------------------------------------------------------------------------------------------------------------
+
+Pokaż gdzie jestem                           $ pwd                                        os.getcwd()
+Przejdź do gałęzi 'dane'                     $ cd dane                                    os.chdir('dane')  
+Przejdź do wyższej gałęzi                    $ cd ..                                      os.chdir('..')
+Stwórz gałąź 'images_20191209'               $ mkdir images_20191209                      os.mkdir('images_20191209')
+Stwórz nowy plik 'earth.jpg'                 $ touch earth.jpg                            plik = open('earth.jpg','w')
+Dopisz 'Witam z pliku' do pliku              $ echo 'Witam z pliku' >> powitanie.txt      plik.write('Witam z pliku')
+                                                                                          plik.flush()
+ 
+```
